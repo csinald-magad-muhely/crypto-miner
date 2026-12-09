@@ -5716,14 +5716,15 @@ tr.row-settled:hover td {
 
   // --- ILLESZTÉSI PONT 1: Saját állapot kiolvasása és alkalmazása ---
 // --- ILLESZTÉSI PONT 1: Saját állapot kiolvasása és alkalmazása ---
-  function extractAppState() {
-    if (typeof window.cmGetAppState === "function") {
-      return window.cmGetAppState();
-    }
-    if (typeof window.appState !== "undefined") return window.appState;
-    if (typeof window.state !== "undefined") return window.state;
-    throw new Error("Nem található állapot objektum (cmGetAppState/appState/state).");
+function extractAppState() {
+  if (typeof window.cmGetAppState === "function") {
+    const s = window.cmGetAppState();
+    if (s && typeof s === "object") return s;
   }
+  if (typeof window.appState !== "undefined") return window.appState;
+  if (typeof window.state !== "undefined") return window.state;
+  throw new Error("Nem található állapot objektum (cmGetAppState/appState/state).");
+}
 
   function applyAppState(nextData) {
     if (!nextData || typeof nextData !== "object") return;
