@@ -5645,6 +5645,15 @@ tr.row-settled:hover td {
   }
 
   // ---- Boot ----
+// ---- Boot ----
+  window.cmGetAppState = () => appState;
+  window.cmSetAppState = (nextState) => {
+    appState = nextState;
+    saveState();
+    recomputeAndRender();
+  };
+  window.cmRefreshView = () => recomputeAndRender();
+
   document.addEventListener('DOMContentLoaded', () => {
     initTheme();
     initNavigation();
@@ -5653,7 +5662,6 @@ tr.row-settled:hover td {
     initSettingsBindings();
     recomputeAndRender();
   });
-})();
 
   </script>
 
@@ -5707,26 +5715,36 @@ tr.row-settled:hover td {
   }
 
   // --- ILLESZTÉSI PONT 1: Saját állapot kiolvasása és alkalmazása ---
+// --- ILLESZTÉSI PONT 1: Saját állapot kiolvasása és alkalmazása ---
   function extractAppState() {
-    // Ha a kódodban globális `state` vagy `appState` objektum van, add vissza azt:
+    if (typeof window.cmGetAppState === "function") {
+      return window.cmGetAppState();
+    }
     if (typeof window.appState !== "undefined") return window.appState;
     if (typeof window.state !== "undefined") return window.state;
-    throw new Error("Nem található globális state objektum (appState/state).");
+    throw new Error("Nem található állapot objektum (cmGetAppState/appState/state).");
   }
 
   function applyAppState(nextData) {
     if (!nextData || typeof nextData !== "object") return;
+    if (typeof window.cmSetAppState === "function") {
+      window.cmSetAppState(nextData);
+      return;
+    }
     if (typeof window.appState !== "undefined") {
       window.appState = nextData;
     } else if (typeof window.state !== "undefined") {
       window.state = nextData;
     }
-    if (typeof window.renderAll === "function") {
+    if (typeof window.cmRefreshView === "function") {
+      window.cmRefreshView();
+    } else if (typeof window.renderAll === "function") {
       window.renderAll();
     } else if (typeof window.render === "function") {
       window.render();
     }
   }
+  // ----------------------------------------------------------------
   // ----------------------------------------------------------------
 
   async function pullFromGitHub({ force = false } = {}) {
