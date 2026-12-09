@@ -1,1 +1,35 @@
-
+{
+  "version": 3,
+  "activeMachine": "machine_1",
+  "activeView": "dashboard",
+  "filters": {
+    "search": "",
+    "settled": "all",
+    "sort": "date_desc"
+  },
+  "settings": {
+    "currency": "Ft",
+    "defaultTariff": 70,
+    "machines": {
+      "machine_1": {
+        "name": "Gép #1",
+        "nominalWatts": 1500
+      },
+      "machine_2": {
+        "name": "Gép #2",
+        "nominalWatts": 1200
+      }
+    }
+  },
+  "partners": {
+    "partner_1": {
+      "name": "Partner 1",
+      "sharePercent": 50
+    },
+    "partner_2": {
+      "name": "Partner 2",
+      "sharePercent": 50
+    }
+  },
+  "entries": []
+}
