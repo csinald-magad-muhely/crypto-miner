@@ -31,5 +31,45 @@
       "sharePercent": 50
     }
   },
-  "entries": []
+  "entries": [
+    {
+      "id": "demo_1",
+      "machine": "machine_1",
+      "date": "2026-12-06T15:04:51.943Z",
+      "kwh": 35.4,
+      "hours": 24,
+      "btc": 0.00039,
+      "priceHuf": 36200000,
+      "tariff": 70,
+      "actor": "partner_1",
+      "note": "Stabil üzem",
+      "settled": true
+    },
+    {
+      "id": "demo_2",
+      "machine": "machine_1",
+      "date": "2026-12-08T15:04:51.943Z",
+      "kwh": 36.8,
+      "hours": 24,
+      "btc": 0.00041,
+      "priceHuf": 36800000,
+      "tariff": 70,
+      "actor": "partner_1",
+      "note": "Jó diff",
+      "settled": false
+    },
+    {
+      "id": "demo_3",
+      "machine": "machine_2",
+      "date": "2026-12-07T15:04:51.943Z",
+      "kwh": 28.1,
+      "hours": 24,
+      "btc": 0.00031,
+      "priceHuf": 36500000,
+      "tariff": 70,
+      "actor": "partner_2",
+      "note": "Második gép mérés",
+      "settled": false
+    }
+  ]
 }
