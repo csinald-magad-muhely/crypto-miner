@@ -5654,7 +5654,7 @@ tr.row-settled:hover td {
   };
   window.cmRefreshView = () => recomputeAndRender();
 
-  document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', () => {
     initTheme();
     initNavigation();
     initQuickForm();
@@ -5662,8 +5662,21 @@ tr.row-settled:hover td {
     initSettingsBindings();
     recomputeAndRender();
   });
+})();
 
-  </script>
+    // ---- Boot ----
+  window.cmGetAppState = () => (typeof appState !== "undefined" ? appState : undefined);
+  window.cmSetAppState = (nextState) => {
+    if (typeof appState !== "undefined") {
+      appState = nextState;
+      if (typeof saveState === "function") saveState();
+      if (typeof recomputeAndRender === "function") recomputeAndRender();
+    }
+  };
+  window.cmRefreshView = () => {
+    if (typeof recomputeAndRender === "function") recomputeAndRender();
+  };
+</script>
 
     <script id="cm-github-sync">
 (() => {
