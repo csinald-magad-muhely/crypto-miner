@@ -3445,8 +3445,19 @@ tr.row-settled:hover td {
   const THEME_KEY = 'cryptominer_studio_theme';
 
   // ---- Application State ----
-  let appState = loadState();
-  let computed = null;
+let appState = loadState();
+let computed = null;
+
+window.cmGetAppState = () => appState;
+window.cmSetAppState = (nextState) => {
+  if (nextState && typeof nextState === 'object') {
+    appState = nextState;
+    saveState();
+    if (typeof recomputeAndRender === 'function') {
+      recomputeAndRender();
+    }
+  }
+};
 
   const ui = {
     rigFilter: 'all',          // 'all' | 'g1' | 'g2'
