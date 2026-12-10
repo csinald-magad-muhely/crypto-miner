@@ -3593,6 +3593,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1796882204815_1hq2",
+          "ts": "2026-12-10T06:55:00",
+          "hashrate": 523.1,
+          "eff": 1.16,
+          "nwc": 466.22,
+          "power": 328.89,
+          "gpus": [
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001
+          ],
+          "others": [
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001,
+            0.9690000000000001
+          ],
+          "kits": null,
+          "note": "Állapotfelvétel",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": null,
+          "actor": "",
+          "settled": null
         }
       ]
     }
@@ -3602,5 +3637,5 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1796882011547
+  "updatedAt": 1796882204815
 }
