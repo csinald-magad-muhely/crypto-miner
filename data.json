@@ -1,14 +1,14 @@
 {
-  "version": 3,
+  "version": 5,
   "sourceWorkbook": "CryptoMiner_2026_ket_gep_adatbevitel.xlsx",
   "rigs": {
     "g1": {
       "id": "g1",
       "name": "1. Gép",
       "shortName": "1. gép",
-      "subtitle": "6 GPU (1×RTX 3070 + 5×RTX 4090)",
+      "subtitle": "6 GPU (6×RTX 4090)",
       "gpuNames": [
-        "GPU 1 / RTX 3070",
+        "GPU 1 / RTX 4090",
         "GPU 2 / RTX 4090",
         "GPU 3 / RTX 4090",
         "GPU 4 / RTX 4090",
@@ -3132,7 +3132,7 @@
           "ts": "2026-12-04T19:00:00",
           "hashrate": 450.9,
           "eff": 1.16,
-          "nwc": 298.88,
+          "nwc": 0,
           "power": 245.04,
           "gpus": [
             0.931,
@@ -3269,10 +3269,10 @@
         },
         {
           "id": "r101",
-          "ts": "2026-12-08T18:34:00",
+          "ts": "2026-12-07T18:34:00",
           "hashrate": 526.9,
           "eff": 1.16,
-          "nwc": 803.86,
+          "nwc": 0,
           "power": 0,
           "gpus": [
             0.856,
@@ -3304,7 +3304,7 @@
         },
         {
           "id": "r102",
-          "ts": "2026-12-08T18:34:00",
+          "ts": "2026-12-07T18:34:00",
           "hashrate": 526.9,
           "eff": 1.16,
           "nwc": 0,
@@ -3812,5 +3812,5 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797063081643
+  "updatedAt": 1797070518996
 }
