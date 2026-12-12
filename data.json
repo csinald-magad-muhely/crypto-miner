@@ -3546,6 +3546,41 @@
           "powerPaid": null,
           "actor": "Tomi",
           "settled": false
+        },
+        {
+          "id": "m_1797071881745_tzdu",
+          "ts": "2026-12-12T11:36:00",
+          "hashrate": null,
+          "eff": null,
+          "nwc": 1460.2,
+          "power": 0,
+          "gpus": [
+            1,
+            0.895,
+            0.895,
+            0.895,
+            0.895,
+            0.895
+          ],
+          "others": [
+            0.174,
+            0.174,
+            0.639,
+            0.639,
+            0.639,
+            0.639
+          ],
+          "kits": null,
+          "note": "Áramszámla fizetés | Áram fizetve: 1098.01 $ | Tomi (nincs rendezve)",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": 1098.01,
+          "actor": "Tomi",
+          "settled": false
         }
       ]
     },
@@ -3882,5 +3917,5 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797071817715
+  "updatedAt": 1797071881745
 }
