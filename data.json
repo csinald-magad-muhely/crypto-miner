@@ -4118,6 +4118,41 @@
           "powerPaid": null,
           "actor": "Robi",
           "settled": false
+        },
+        {
+          "id": "m_1797187150181_t5di",
+          "ts": "2026-12-13T19:38:00",
+          "hashrate": 480.7,
+          "eff": null,
+          "nwc": 142.78,
+          "power": 345.37,
+          "gpus": [
+            0.89,
+            0.89,
+            0.89,
+            0.89,
+            0.89,
+            0.89
+          ],
+          "others": [
+            0.89,
+            0.89,
+            0.89,
+            0.89,
+            0.89,
+            0.89
+          ],
+          "kits": null,
+          "note": "Állapotfelvétel",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": null,
+          "actor": "",
+          "settled": null
         }
       ]
     },
@@ -4209,5 +4244,5 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797160232066
+  "updatedAt": 1797187150181
 }
