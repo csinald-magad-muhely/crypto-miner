@@ -4120,6 +4120,88 @@
           "settled": false
         }
       ]
+    },
+    "g3": {
+      "id": "g3",
+      "name": "3. Gép",
+      "shortName": "3. gép",
+      "subtitle": "6 GPU (6×RTX 3070) · 360 MH/s",
+      "gpuNames": [
+        "GPU 1 / RTX 3070",
+        "GPU 2 / RTX 3070",
+        "GPU 3 / RTX 3070",
+        "GPU 4 / RTX 3070",
+        "GPU 5 / RTX 3070",
+        "GPU 6 / RTX 3070"
+      ],
+      "otherNames": [
+        "Alaplap",
+        "Tápegység",
+        "Processzor",
+        "Hűtés",
+        "Memória",
+        "Hálózat"
+      ],
+      "settings": {
+        "nwcPrice": 50,
+        "kitPrice": 2500,
+        "baseMaxHashrate": 360,
+        "activeGpus": 6,
+        "fallbackNwcPerHour": null,
+        "forecastDays": 30,
+        "rigInvestment": 232500,
+        "investmentBreakdown": {
+          "machine": 185000,
+          "otherParts": 47500,
+          "gpus": 0
+        },
+        "fallbackDailyPower": 0,
+        "otherWarnThreshold": 0.2,
+        "shortIntervalHours": 0.5,
+        "hashDiffWarn": 0.5,
+        "kitEffect": 0.25,
+        "extraGpuCost": 0,
+        "extraKitCost": 0,
+        "extraKitAccounted": 0,
+        "upgradeRowIndex": null
+      },
+      "measurements": [
+        {
+          "id": "r9_g3_1797160232066",
+          "ts": "2026-12-13T12:10:32",
+          "hashrate": 360,
+          "eff": null,
+          "nwc": 0,
+          "power": 0,
+          "gpus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "others": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "kits": null,
+          "note": "Beüzemelés – 6 GPU + 6 egyéb alkatrész, 100%; induló beruházás: 232 500 $.",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": null,
+          "actor": "",
+          "settled": null
+        }
+      ]
     }
   },
   "partners": [
@@ -4127,5 +4209,5 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797146445704
+  "updatedAt": 1797160232066
 }
