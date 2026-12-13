@@ -4048,6 +4048,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1797146238485_s7cf",
+          "ts": "2026-12-13T08:14:00",
+          "hashrate": null,
+          "eff": null,
+          "nwc": 0,
+          "power": 234.49,
+          "gpus": [
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999
+          ],
+          "others": [
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999,
+            0.9009999999999999
+          ],
+          "kits": null,
+          "note": "Eladás | 203.245772 NWC / 10988.26 USD | Robi (nincs rendezve)",
+          "hourCorr": null,
+          "soldNwc": 203.245772,
+          "soldUsd": 10988.26,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": null,
+          "actor": "Robi",
+          "settled": false
         }
       ]
     }
@@ -4057,5 +4092,5 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797146079986
+  "updatedAt": 1797146238485
 }
