@@ -4244,5 +4244,19 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797187150181
+  "updatedAt": 1797191879466,
+  "manualSettlements": [
+    {
+      "id": "ms_1797191879466_1ddo",
+      "ts": "2026-12-12T20:57:00",
+      "rigId": "g3",
+      "category": "Gépbeszerzés",
+      "direction": "out",
+      "amount": 185000,
+      "actor": "Robi",
+      "settled": false,
+      "detail": "3. gép megvásárlása",
+      "note": ""
+    }
+  ]
 }
