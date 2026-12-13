@@ -4244,7 +4244,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797191879466,
+  "updatedAt": 1797191915536,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
@@ -4256,6 +4256,18 @@
       "actor": "Robi",
       "settled": false,
       "detail": "3. gép megvásárlása",
+      "note": ""
+    },
+    {
+      "id": "ms_1797191915536_0b3j",
+      "ts": "2026-12-12T20:58:00",
+      "rigId": "g3",
+      "category": "Alkatrész",
+      "direction": "out",
+      "amount": 47500,
+      "actor": "Robi",
+      "settled": false,
+      "detail": "3. géphez alkatrészek megvásárlása",
       "note": ""
     }
   ]
