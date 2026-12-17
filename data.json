@@ -3861,6 +3861,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1797487785611_ormr",
+          "ts": "2026-12-17T07:09:00",
+          "hashrate": null,
+          "eff": null,
+          "nwc": 534.62,
+          "power": 125.06,
+          "gpus": [
+            0.593,
+            0.7879999999999999,
+            0.7879999999999999,
+            0.7879999999999999,
+            0.7879999999999999,
+            0.7879999999999999
+          ],
+          "others": [
+            0.317,
+            0.317,
+            0.532,
+            0.532,
+            0.532,
+            0.532
+          ],
+          "kits": 2,
+          "note": "Javítás | 2 db: Alaplap -> 31.7%; Tápegység -> 31.7% | Robi (nincs rendezve)",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": 5000,
+          "powerPaid": null,
+          "actor": "Robi",
+          "settled": false
         }
       ]
     },
@@ -4769,7 +4804,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797487737861,
+  "updatedAt": 1797487785611,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
