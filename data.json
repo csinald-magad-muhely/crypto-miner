@@ -3825,7 +3825,7 @@
           "fixedRepairCost": null,
           "powerPaid": 997.41,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797487737861_ol59",
@@ -4804,7 +4804,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797521136138,
+  "updatedAt": 1797521138578,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
