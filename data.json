@@ -5320,6 +5320,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1797761262144_9rpv",
+          "ts": "2026-12-20T11:06:00",
+          "hashrate": 304.4,
+          "eff": null,
+          "nwc": 0,
+          "power": 288.5,
+          "gpus": [
+            0.845,
+            0.845,
+            0.845,
+            0.845,
+            0.845,
+            0.845
+          ],
+          "others": [
+            0.845,
+            0.845,
+            0.845,
+            0.845,
+            0.845,
+            0.845
+          ],
+          "kits": null,
+          "note": "Eladás | 1027.26 NWC / 56584 USD | Tomi (nincs rendezve)",
+          "hourCorr": null,
+          "soldNwc": 1027.26,
+          "soldUsd": 56584,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": null,
+          "actor": "Tomi",
+          "settled": false
         }
       ]
     }
@@ -5329,7 +5364,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797761129183,
+  "updatedAt": 1797761262144,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
