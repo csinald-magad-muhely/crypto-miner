@@ -3545,7 +3545,7 @@
           "fixedRepairCost": 2500,
           "powerPaid": null,
           "actor": "Tomi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797071881745_tzdu",
@@ -4000,7 +4000,7 @@
           "fixedRepairCost": 12500,
           "powerPaid": null,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797619596516_g7k7",
@@ -4070,7 +4070,7 @@
           "fixedRepairCost": null,
           "powerPaid": null,
           "actor": "Tomi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797832367770_g2ll",
@@ -4140,7 +4140,7 @@
           "fixedRepairCost": null,
           "powerPaid": 1055.54,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797963276363_nklj",
@@ -5027,7 +5027,7 @@
           "fixedRepairCost": 20000,
           "powerPaid": null,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797752226121_xwqj",
@@ -5132,7 +5132,7 @@
           "fixedRepairCost": null,
           "powerPaid": null,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797831961432_s12y",
@@ -5202,7 +5202,7 @@
           "fixedRepairCost": null,
           "powerPaid": 1058.89,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797929928652_jtv9",
@@ -5564,7 +5564,7 @@
           "fixedRepairCost": null,
           "powerPaid": null,
           "actor": "Tomi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1797832153488_xysg",
@@ -5644,7 +5644,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1797963276363,
+  "updatedAt": 1797968179388,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
