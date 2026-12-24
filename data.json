@@ -4245,7 +4245,7 @@
           "fixedRepairCost": 2500,
           "powerPaid": null,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1798095645591_w1xo",
@@ -4315,7 +4315,7 @@
           "fixedRepairCost": null,
           "powerPaid": null,
           "actor": "Tomi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1798135969989_4sz3",
@@ -4350,7 +4350,7 @@
           "fixedRepairCost": null,
           "powerPaid": 819.48,
           "actor": "Tomi",
-          "settled": false
+          "settled": true
         }
       ]
     },
@@ -5517,7 +5517,7 @@
           "fixedRepairCost": null,
           "powerPaid": null,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1798135374675_0n8n",
@@ -5587,7 +5587,7 @@
           "fixedRepairCost": null,
           "powerPaid": 817.69,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         }
       ]
     },
@@ -6089,7 +6089,7 @@
           "fixedRepairCost": 20000,
           "powerPaid": null,
           "actor": "Robi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1798135535885_cctu",
@@ -6124,7 +6124,7 @@
           "fixedRepairCost": null,
           "powerPaid": null,
           "actor": "Tomi",
-          "settled": false
+          "settled": true
         },
         {
           "id": "m_1798136199815_m6n9",
@@ -6159,7 +6159,7 @@
           "fixedRepairCost": null,
           "powerPaid": 626.22,
           "actor": "Tomi",
-          "settled": false
+          "settled": true
         }
       ]
     }
@@ -6169,7 +6169,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1798136199815,
+  "updatedAt": 1798137235148,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
