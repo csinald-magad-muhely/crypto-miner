@@ -5728,6 +5728,41 @@
           "powerPaid": 841.33,
           "actor": "Robi",
           "settled": false
+        },
+        {
+          "id": "m_1798447236418_xp5k",
+          "ts": "2026-12-28T09:40:00",
+          "hashrate": 437.9,
+          "eff": null,
+          "nwc": 1032.43,
+          "power": 0,
+          "gpus": [
+            0.8109999999999999,
+            0.8109999999999999,
+            0.8109999999999999,
+            0.8109999999999999,
+            0.8109999999999999,
+            0.8109999999999999
+          ],
+          "others": [
+            0.8109999999999999,
+            0.8109999999999999,
+            0.5660000000000001,
+            0.5660000000000001,
+            0.5660000000000001,
+            0.5660000000000001
+          ],
+          "kits": null,
+          "note": "Állapotfelvétel",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": null,
+          "actor": "",
+          "settled": null
         }
       ]
     },
@@ -6344,7 +6379,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1798447117432,
+  "updatedAt": 1798447236418,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
