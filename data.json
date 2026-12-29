@@ -4596,6 +4596,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1798585663256_py4r",
+          "ts": "2026-12-30T00:05:00",
+          "hashrate": null,
+          "eff": null,
+          "nwc": 158.06,
+          "power": 370.67,
+          "gpus": [
+            0.8540000000000001,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "others": [
+            0.285,
+            0.285,
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "kits": 7,
+          "note": "Javítás | 7 db: GPU 2 / RTX 4090 -> 100%; GPU 3 / RTX 4090 -> 100%; GPU 4 / RTX 4090 -> 100%; GPU 5 / RTX 4090 -> 100%; GPU 6 / RTX 4090 -> 100%; Alaplap -> 28.5%; Tápegység -> 28.5% | Robi (nincs rendezve)",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": 17500,
+          "powerPaid": null,
+          "actor": "Robi",
+          "settled": false
         }
       ]
     },
@@ -6764,7 +6799,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1798585539051,
+  "updatedAt": 1798585663256,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
