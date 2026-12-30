@@ -6113,6 +6113,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1798665983472_xrrn",
+          "ts": "2026-12-30T22:25:00",
+          "hashrate": 540,
+          "eff": null,
+          "nwc": 401.9,
+          "power": 590.8,
+          "gpus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "others": [
+            1,
+            1,
+            0.51,
+            0.51,
+            0.51,
+            0.51
+          ],
+          "kits": 8,
+          "note": "Javítás | 8 db: GPU 1 -> 100%; GPU 2 -> 100%; GPU 3 -> 100%; GPU 4 -> 100%; GPU 5 -> 100%; GPU 6 -> 100%; Alaplap -> 100%; Tápegység -> 100% | Robi (nincs rendezve)",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": 20000,
+          "powerPaid": null,
+          "actor": "Robi",
+          "settled": false
         }
       ]
     },
@@ -6834,7 +6869,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1798620340712,
+  "updatedAt": 1798665983472,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
