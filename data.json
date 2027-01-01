@@ -6183,6 +6183,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1798784139800_m7tv",
+          "ts": "2027-01-01T07:15:00",
+          "hashrate": 523.6,
+          "eff": null,
+          "nwc": 854.3,
+          "power": 909.7,
+          "gpus": [
+            0.97,
+            0.97,
+            0.97,
+            0.97,
+            0.97,
+            0.97
+          ],
+          "others": [
+            0.97,
+            0.97,
+            0.479,
+            0.479,
+            0.479,
+            0.479
+          ],
+          "kits": null,
+          "note": "Állapotfelvétel",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": null,
+          "actor": "",
+          "settled": null
         }
       ]
     },
@@ -6904,7 +6939,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1798666146595,
+  "updatedAt": 1798784139800,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
