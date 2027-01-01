@@ -6218,6 +6218,41 @@
           "powerPaid": null,
           "actor": "",
           "settled": null
+        },
+        {
+          "id": "m_1798784180904_7py0",
+          "ts": "2027-01-01T07:16:00",
+          "hashrate": null,
+          "eff": null,
+          "nwc": 854.3,
+          "power": 0,
+          "gpus": [
+            0.97,
+            0.97,
+            0.97,
+            0.97,
+            0.97,
+            0.97
+          ],
+          "others": [
+            0.97,
+            0.97,
+            0.479,
+            0.479,
+            0.479,
+            0.479
+          ],
+          "kits": null,
+          "note": "Áramszámla fizetés | Áram fizetve: 909.86 $ | Robi (nincs rendezve)",
+          "hourCorr": null,
+          "soldNwc": null,
+          "soldUsd": null,
+          "partsCost": null,
+          "partsName": "",
+          "fixedRepairCost": null,
+          "powerPaid": 909.86,
+          "actor": "Robi",
+          "settled": false
         }
       ]
     },
@@ -6939,7 +6974,7 @@
     "Tomi",
     "Közös"
   ],
-  "updatedAt": 1798784139800,
+  "updatedAt": 1798784180904,
   "manualSettlements": [
     {
       "id": "ms_1797191879466_1ddo",
